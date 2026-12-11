@@ -9,7 +9,7 @@
 程式碼：https://github.com/Metricra-code/revision-desk
 
 
-產品提案（Q1～Q5）：[PROPOSAL.md](PROPOSAL.md)（另有 [PROPOSAL.pdf](PROPOSAL.pdf) 供繳交）。展示影片旁白：[demo/NARRATION.md](demo/NARRATION.md)。
+產品提案（Q1～Q5）：[PROPOSAL.md](PROPOSAL.md)（另有 [PROPOSAL.pdf](PROPOSAL.pdf) 供繳交）。AI 使用紀錄：[AI_USAGE.md](AI_USAGE.md)。展示影片旁白：[demo/NARRATION.md](demo/NARRATION.md)。
 
 ## 快速開始
 
