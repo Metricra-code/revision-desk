@@ -1,6 +1,6 @@
 # 修改單收件匣 產品提案
 
-應徵職務：前端工程師　姓名：＿＿＿＿　展示網址：https://revision-desk-two.vercel.app
+應徵職務：前端工程師　姓名：＿＿＿＿　展示網址：https://revision-desk-two.vercel.app　程式碼：https://github.com/Metricra-code/revision-desk
 
 > 標示說明：**〔事實〕** 有公開來源，編號對應文末參考資料。**〔假設〕** 是我的推估，尚未驗證，會在 Q5 的計畫中檢驗。本提案沒有進行使用者訪談，所以沒有任何訪談結果。
 
