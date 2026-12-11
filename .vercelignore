@@ -1,0 +1,8 @@
+playwright-report
+test-results
+e2e
+.impeccable.md
+*.tsbuildinfo
+demo
+scripts
+PROPOSAL.pdf
